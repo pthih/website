@@ -1,8 +1,11 @@
 <!-- Synced copy of the shared agent guidance.
 Canonical source: pthih/agent-guidance AGENTS.md
-Source commit: 294adf63db6a2c211ecf4d6c67898e9831d780f9
-Source file SHA: 474ff7a5bccea83b9caeb9355a3f5b2d195072e1
+Source: agent-guidance PR #2, branch docs/add-sync-and-current-state-rules
+Source commit: dd82cea0dce7bea432095c027111fa5126ef50a8
+Source file SHA: be540e2a5ca228ecd4fe4b42ca52bc8107249e75
 Synced: 2026-12-15 (America/Chicago)
+Note: PR #2 is not merged yet, so this source commit is on its branch.
+Re-verify the source commit after PR #2 merges.
 Do not edit the shared guidance in this copy. Edit the canonical file in
 pthih/agent-guidance, then re-copy it here. Repository-specific guidance is
 in the section at the end of this file. -->
@@ -21,6 +24,8 @@ This file is the canonical shared instruction set for AI agents working in Phyo 
 ## Project documentation and changes
 
 - Document projects and their changes in the relevant repository so there is a durable record of the work.
+- After every merge, update the repository's current-state record in the same PR as the change that caused it (homelab: `docs/CURRENT-STATE.md`; website: `docs/PROJECT-RECORD.md`). Do not leave a merged change without its current-state update.
+- When this shared guidance changes, copy the updated file into each in-scope personal repository (currently `pthih/homelab` and `pthih/website`), and update the sync record in `agent-guidance/README.md`. Do not edit the shared section in a repository copy directly — edit this canonical file, then re-copy it.
 - Use pull requests to document and review changes, including changes made locally to the home Pi or other local systems. Record the change in the appropriate project repository and use its established PR workflow.
 - Work within the existing project repository and its established structure.
 - Preserve unrelated local edits and existing user data or project configuration. Inspect the working state before editing; use a branch and do not push directly to the default branch.
