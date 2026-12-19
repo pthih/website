@@ -43,6 +43,8 @@ Deployment confirms publication of those files; it does not prove every visual d
 
 ### Hosting, domain, and search discovery
 
+See the [domain and subdomain inventory](https://github.com/pthih/homelab/blob/main/docs/homelab-runbook.md#domain-and-subdomain-inventory) for hosting, access, and lifecycle status across `phyothiha.com` and its subdomains.
+
 Phyo considered GoDaddy hosting because forwarding the domain left a github.io address in the address bar. The assistant explained that custom-domain DNS can retain the purchased domain while keeping GitHub Pages hosting. Phyo retained GitHub Pages rather than purchasing hosting for this purpose.
 
 Recorded setup: forwarding removed; GitHub ownership TXT challenge verified; apex A records and www CNAME configured; GitHub DNS check succeeded; certificate eventually became available and Phyo enabled Enforce HTTPS. Certificate provisioning was allowed time rather than immediately restarted. Do not retain the challenge value as project documentation.
