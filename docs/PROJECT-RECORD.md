@@ -186,3 +186,5 @@ Release and live verification are pending.
 Remove the Health and Recent incidents shortcuts to keep the sticky header compact on small screens. Both sections retain their fragment IDs for direct links. The brand, theme switch and history magnification remain in place. Release and live verification are pending.
 
 The summary now serves as the main heading. Its publication time sits at the upper right on wider screens and below the summary on small screens, removing the separate Health heading row.
+
+The public header now pairs Phyo Thiha with Monitor to match the personal website. The tab title is “Phyo Thiha · Status” and the page description uses the same name.
