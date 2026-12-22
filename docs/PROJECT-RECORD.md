@@ -188,3 +188,7 @@ Remove the Health and Recent incidents shortcuts to keep the sticky header compa
 The summary now serves as the main heading. Its publication time sits at the upper right on wider screens and below the summary on small screens, removing the separate Health heading row.
 
 The public header now pairs Phyo Thiha with Monitor to match the personal website. The tab title is “Phyo Thiha · Status” and the page description uses the same name.
+
+## 2026-12-21 — Public status history colors
+
+The history bars and legend use the approved Base Camp light and Graphite dark colors for healthy days, disruptions and missing data. The public page keeps its three existing status categories and centered hover magnification. Deployment and live verification are pending.
