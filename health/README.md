@@ -1,7 +1,7 @@
 # Phyo Thiha public status page
 
-Served at https://phyothiha.com/health/ with pubstat.phyothiha.com redirecting to
-it. Only sanitized service summaries, daily states and generic incident
+Public address https://status.phyothiha.com/ (cutover pending verification).
+GitHub Pages continues to serve https://phyothiha.com/health/ and both feeds. Only sanitized service summaries, daily states and generic incident
 timestamps are public. No private diagnostics or device addresses are included.
 
 ## Central-time history

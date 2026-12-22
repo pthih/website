@@ -192,3 +192,7 @@ The public header now pairs Phyo Thiha with Monitor to match the personal websit
 ## 2026-12-21 — Public status history colors
 
 The history bars and legend use the approved Base Camp light and Graphite dark colors for healthy days, disruptions and missing data. The public page keeps its three existing status categories and centered hover magnification. Deployment and live verification are pending.
+
+## 2026-12-22 — Public status hostname
+
+Update the displayed hostname to status.phyothiha.com. Keep the GitHub Pages origin, canonical origin link and relative feed paths intact. Cloudflare serves the dedicated hostname and supplies its own canonical URL. Release and live verification pending.
