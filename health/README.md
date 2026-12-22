@@ -1,4 +1,4 @@
-# Public Base Camp health page
+# Phyo Thiha public status page
 
 Served at https://phyothiha.com/health/ with pubstat.phyothiha.com redirecting to
 it. Only sanitized service summaries, daily states and generic incident

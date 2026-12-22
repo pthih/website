@@ -180,3 +180,11 @@ Responsive, calendar and public home tests passed. Publication pending.
 The proposed interaction enlarges the hovered day equally above and below its center and tapers across three neighbors on each side. This helps readers follow a date across dense rows while preserving status colors. Fine pointers use the standard arrow. Reduced motion retains a static outline. Keyboard focus, day selection and monitoring data are unchanged.
 
 Release and live verification are pending.
+
+## 2026-12-21 — Simplify the public status header
+
+Remove the Health and Recent incidents shortcuts to keep the sticky header compact on small screens. Both sections retain their fragment IDs for direct links. The brand, theme switch and history magnification remain in place. Release and live verification are pending.
+
+The summary now serves as the main heading. Its publication time sits at the upper right on wider screens and below the summary on small screens, removing the separate Health heading row.
+
+The public header now pairs Phyo Thiha with Monitor to match the personal website. The tab title is “Phyo Thiha · Status” and the page description uses the same name.
