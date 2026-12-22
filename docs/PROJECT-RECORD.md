@@ -184,3 +184,5 @@ Release and live verification are pending.
 ## 2026-12-21 — Simplify the public status header
 
 Remove the Health and Recent incidents shortcuts to keep the sticky header compact on small screens. Both sections retain their fragment IDs for direct links. The brand, theme switch and history magnification remain in place. Release and live verification are pending.
+
+The summary now serves as the main heading. Its publication time sits at the upper right on wider screens and below the summary on small screens, removing the separate Health heading row.
