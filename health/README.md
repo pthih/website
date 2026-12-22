@@ -1,6 +1,6 @@
 # Phyo Thiha public status page
 
-Public address https://status.phyothiha.com/ (cutover pending verification).
+Public address https://status.phyothiha.com/.
 GitHub Pages continues to serve https://phyothiha.com/health/ and both feeds. Only sanitized service summaries, daily states and generic incident
 timestamps are public. No private diagnostics or device addresses are included.
 

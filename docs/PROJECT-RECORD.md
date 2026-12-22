@@ -195,4 +195,4 @@ The history bars and legend use the approved Base Camp light and Graphite dark c
 
 ## 2026-12-22 — Public status hostname
 
-Update the displayed hostname to status.phyothiha.com. Keep the GitHub Pages origin, canonical origin link and relative feed paths intact. Cloudflare serves the dedicated hostname and supplies its own canonical URL. Release and live verification pending.
+Update the displayed hostname to status.phyothiha.com. Keep the GitHub Pages origin, canonical origin link and relative feed paths intact. Cloudflare serves the dedicated hostname and supplies its own canonical URL. PR #47 merged and the updated label was verified at https://status.phyothiha.com/ on December 22. The old hostname redirected to the new page. Both feeds matched the Pages origin and all three status rows loaded.
