@@ -174,3 +174,9 @@ Phyo selected 100% zoom and 77% vertical crop, then asked to remove the lower Na
 PR #43 groups history rows and keeps the theme switch visible while scrolling.
 The graphite and light colors align with Systems. Feed logic is unchanged.
 Responsive, calendar and public home tests passed. Publication pending.
+
+## 2026-12-21 — Health history hover preview
+
+The proposed interaction enlarges the hovered day equally above and below its center and tapers across three neighbors on each side. This helps readers follow a date across dense rows while preserving status colors. Fine pointers use the standard arrow. Reduced motion retains a static outline. Keyboard focus, day selection and monitoring data are unchanged.
+
+Release and live verification are pending.
